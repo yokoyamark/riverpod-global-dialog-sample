@@ -1,11 +1,11 @@
 {
-    "name": "riverpod_global_dialog_sample",
-    "short_name": "riverpod_global_dialog_sample",
+    "name": "Riverpod Global Dialog Sample",
+    "short_name": "Dialog Sample",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Riverpod で作る優先度付きダイアログキューのデモです。ダイアログの依頼が重ならず、優先度の高い順に1つずつ表示される様子を確認できます。",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
